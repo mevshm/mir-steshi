@@ -121,6 +121,7 @@ h1{margin:0;text-shadow:0 2px 14px rgba(20,14,50,.55);font:800 clamp(24px,3.2vw,
 #intro.off .l{transform:translateX(-103%) scaleX(.8)}#intro.off .r{transform:translateX(103%) scaleX(-.8)}#intro.off .val{transform:translateY(-120%)}#intro.off .ibox{opacity:0}
 .ibox{position:relative;background:rgba(27,16,54,.94);border:2px solid var(--gold);border-radius:30px;padding:clamp(24px,4vw,42px) clamp(20px,4vw,44px);max-width:620px;margin-top:9vh;text-align:center;transition:opacity .3s;box-shadow:0 24px 60px rgba(20,0,16,.55)}
 .ibox h2{margin:0;font:800 clamp(27px,5vw,46px)/1.15 var(--show)}
+.ibox h2{font-size:clamp(46px,8vw,76px);line-height:1.05}.ibox h2 span{display:block;margin-top:10px;font-size:clamp(19px,2.7vw,27px);font-weight:700;line-height:1.3;text-wrap:balance}
 .ibox p{margin:16px 0 0;font-size:18px;line-height:1.5}
 .ibox .mln{display:block;font:800 clamp(25px,4.4vw,40px)/1.25 var(--show);color:var(--gold);white-space:nowrap}
 .ibox small{display:block;margin:14px 0 22px;font-size:15px;color:var(--mute)}
@@ -139,7 +140,7 @@ h1{margin:0;text-shadow:0 2px 14px rgba(20,14,50,.55);font:800 clamp(24px,3.2vw,
 <button id="back" hidden>← Вся карта</button>
 <article id="side" hidden><div class="sbody" id="sbody" aria-live="polite"></div><div class="snav"><button id="prev">← Назад</button><button id="next" class="main">Дальше →</button></div></article>
 <div id="panel" role="dialog" aria-modal="true" aria-label="Банк идей и рост" hidden><div class="pbox"><div class="phead"><button data-p="bank">Банк идей</button><button data-p="grow">Путь и рост</button><button id="pclose">Закрыть</button></div><div class="pbody" id="pbody"></div></div></div>
-<div id="intro"><div class="cur l"></div><div class="cur r"></div><div class="val"></div><div class="ibox"><h2>Вселенная Стеши</h2><p>Глобальная стратегия: что снимаем и куда двигаемся, чтобы прийти к <b class="mln">1 000 000</b> подписчиков</p><small>Нажимайте на точки: идём снизу вверх, от первой съёмки к большой сцене.</small><button id="go" class="main">Открыть карту</button></div></div>
+<div id="intro"><div class="cur l"></div><div class="cur r"></div><div class="val"></div><div class="ibox"><h2>Стеша<span>Стратегия сильного личного бренда</span></h2><p>Большая мечта, пять островов и путь к <b class="mln">1 000 000</b> подписчиков</p><small>Первая остановка: 50 000 к маю</small><button id="go" class="main">Открыть карту</button></div></div>
 <script>
 {
 const SZ=1150;
